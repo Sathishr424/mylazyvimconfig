@@ -20,6 +20,11 @@ return {
           name = "Ollama",
           end_point = "http://localhost:11434/v1/completions",
           model = "qwen2.5-coder:1.5b",
+          --
+          -- api_key = "tl-fbbf5fd8a1e513c7777027cd698b103c8acc4617babc4ac9",
+          -- name = "AMD",
+          -- end_point = "https://api.tokenlab.amd.com/v1",
+          -- model = "Qwen3.8-27B",
           optional = {
             max_tokens = 64,
             temperature = 0.2,
